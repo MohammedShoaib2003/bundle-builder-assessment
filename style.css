@@ -1,0 +1,238 @@
+/* Reset some basics */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  padding: 20px;
+  color: #333;
+}
+
+/* Outer container */
+.view {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Top message banner */
+.top-message {
+  text-align: center;
+  font-weight: bold;      
+  color: #333333;         
+  font-size: 1.2rem;    
+  margin-bottom: 25px;
+}
+
+/* Wrapper for product grid and sidebar */
+.product-bundle {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Product grid styling */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  flex: 3;
+}
+
+/* Individual product card */
+.product-card {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.product-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: center;
+  color: #222;
+}
+
+.product-price {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* Button neutral style */
+.add-to-bundle {
+  background-color: #ccc;
+  border: none;
+  color: #333;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.add-to-bundle:hover {
+  background-color: #bbb;
+}
+
+/* Toggled "added" button style */
+.add-to-bundle[aria-pressed="true"] {
+  background-color: #555555;
+  color: white;
+  cursor: default;
+  box-shadow: 0 0 8px rgba(85, 85, 85, 0.6);
+}
+
+.add-to-bundle[aria-pressed="true"]:hover {
+  background-color: #444444;
+}
+
+/* Sidebar styling */
+.bundle-sidebar {
+  background: #f0f0f0;
+  padding: 25px 20px;
+  border-radius: 12px;
+  flex: 1;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bundle-sidebar h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Progress bar container */
+.progress {
+  background: #ddd;
+  border-radius: 20px;
+  height: 16px;
+  width: 100%;
+  margin-bottom: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #555555;
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s ease-in-out;
+  border-radius: 20px 0 0 20px;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Selected products list */
+.selected-products {
+  flex-grow: 1;
+  margin-bottom: 20px;
+  overflow-y: auto;
+  max-height: 250px;
+  scroll-behavior: smooth;
+}
+
+.selected-products .selected-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Summary text */
+.summary p {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+.summary .discount {
+  color: #666;
+}
+
+/* Add Bundle button */
+#bundle-btn {
+  background-color: #ccc;
+  color: #333;
+  border: none;
+  padding: 15px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#bundle-btn:disabled {
+  background-color: #eee;
+  cursor: not-allowed;
+}
+
+#bundle-btn:not(:disabled):hover {
+  background-color: #bbb;
+}
+
+/* Focus outlines for accessibility */
+.add-to-bundle:focus,
+#bundle-btn:focus {
+  outline: 3px solid #555555;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling for selected products */
+.selected-products::-webkit-scrollbar {
+  width: 6px;
+}
+
+.selected-products::-webkit-scrollbar-thumb {
+  background-color: #999;
+  border-radius: 3px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .product-bundle {
+    flex-direction: column;
+  }
+
+  .bundle-sidebar {
+    max-width: 100%;
+    margin-top: 25px;
+    padding: 20px 15px;
+  }
+}

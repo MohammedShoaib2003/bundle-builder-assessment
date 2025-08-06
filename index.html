@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css" />
+  <title>Coding Assessment L2 Boilerplate</title>
+</head>
+
+<body>
+  <div class="view">
+    <div class="top-message">Buy3 and Save 30%</div>
+
+    <section class="product-bundle">
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="./assets/Pic1.jpg" alt="Tie-Dye Lounge Set" class="product-image" />
+          <h3 class="product-title">Tie-Dye Lounge Set</h3>
+          <p class="product-price">$150.00</p>
+          <button class="add-to-bundle" aria-pressed="false">Add to Bundle</button>
+        </div>
+
+        <div class="product-card">
+          <img src="./assets/Pic2.jpg" alt="Sunburst Tracksuit" class="product-image" />
+          <h3 class="product-title">Sunburst Tracksuit</h3>
+          <p class="product-price">$150.00</p>
+          <button class="add-to-bundle" aria-pressed="false">Add to Bundle</button>
+        </div>
+
+        <div class="product-card">
+          <img src="./assets/Pic3.jpg" alt="Retro Red Streetwear" class="product-image" />
+          <h3 class="product-title">Retro Red Streetwear</h3>
+          <p class="product-price">$150.00</p>
+          <button class="add-to-bundle" aria-pressed="false">Add to Bundle</button>
+        </div>
+
+        <div class="product-card">
+          <img src="./assets/Pic4.jpg" alt="Urban Sportwear Combo" class="product-image" />
+          <h3 class="product-title">Urban Sportwear Combo</h3>
+          <p class="product-price">$150.00</p>
+          <button class="add-to-bundle" aria-pressed="false">Add to Bundle</button>
+        </div>
+
+        <div class="product-card">
+          <img src="./assets/Pic5.jpg" alt="Oversized Knit & Coat" class="product-image" />
+          <h3 class="product-title">Oversized Knit & Coat</h3>
+          <p class="product-price">$150.00</p>
+          <button class="add-to-bundle" aria-pressed="false">Add to Bundle</button>
+        </div>
+
+        <div class="product-card">
+          <img src="./assets/Pic6.jpg" alt="Chic Monochrome Blazer" class="product-image" />
+          <h3 class="product-title">Chic Monochrome Blazer</h3>
+          <p class="product-price">$150.00</p>
+          <button class="add-to-bundle" aria-pressed="false">Add to Bundle</button>
+        </div>
+      </div>
+
+      <aside class="bundle-sidebar">
+        <h2>Your Bundle</h2>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
+          <div class="progress-bar" style="width: 0%;"></div>
+          <p class="progress-text">0 of 3 selected</p>
+        </div>
+
+        <div class="selected-products"></div>
+
+        <div class="summary">
+          <p>Subtotal: <span id="subtotal">$0.00</span></p>
+          <p class="discount">Discount: -<span id="discount">$0.00</span></p>
+        </div>
+
+        <button id="bundle-btn" disabled>Add Bundle to Cart</button>
+      </aside>
+    </section>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
